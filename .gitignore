@@ -1,0 +1,17 @@
+# Maven build output
+target/
+
+# Bundled Maven distribution (not part of the project)
+apache-maven-3.9.6/
+apache-maven.zip
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
